@@ -7280,7 +7280,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 108.712 162.56 90)
 			(effects
 				(font
@@ -7821,7 +7821,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 109.22 146.05 90)
 			(effects
 				(font
@@ -9320,7 +9320,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 109.22 181.102 90)
 			(effects
 				(font

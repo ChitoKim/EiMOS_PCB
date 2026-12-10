@@ -1829,7 +1829,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "97e70632-e07f-4129-9db1-8fa5614bab94")
@@ -3604,7 +3604,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
-		(path "/bb14c559-b426-4e6e-91c5-c82271ed79b4")
+		(path "/d2859ea4-434a-4cdd-b7fb-f0ee8ea14e31")
 		(sheetname "/")
 		(sheetfile "EiMOSNanoShield.kicad_sch")
 		(attr smd)
@@ -6559,7 +6559,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "2b4eb8e0-773c-49f8-9c89-6d6734edaef0")
@@ -6924,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Value" "BSS138"
+		(property "Value" "AO3400A"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "bcf02619-8e71-4e2b-8472-2182b964350e")
