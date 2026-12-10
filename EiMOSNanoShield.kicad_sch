@@ -9886,7 +9886,7 @@
 				)
 			)
 		)
-		(property "Value" "50k"
+		(property "Value" "10k"
 			(at 115.57 162.56 90)
 			(effects
 				(font
@@ -10019,7 +10019,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2k"
 			(at 115.57 146.05 90)
 			(effects
 				(font
@@ -12289,7 +12289,7 @@
 				)
 			)
 		)
-		(property "Value" "500k"
+		(property "Value" "100k"
 			(at 115.57 181.61 90)
 			(effects
 				(font
