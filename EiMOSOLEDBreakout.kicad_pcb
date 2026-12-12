@@ -784,7 +784,7 @@
 		(at 113.15 59.69)
 		(descr "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH vertical")
-		(property "Reference" "J1"
+		(property "Reference" "J21"
 			(at 3.75 -3.55 0)
 			(layer "F.SilkS")
 			(uuid "92b96a15-6d2a-40c8-a3f8-d988735d044f")
@@ -1076,7 +1076,7 @@
 		(at 113.03 67.31 90)
 		(descr "Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x04 2.54mm single row")
-		(property "Reference" "J2"
+		(property "Reference" "J22"
 			(at 0 -2.77 90)
 			(layer "F.SilkS")
 			(uuid "8b5f3392-9fa8-4272-994f-b7c325b30faa")
@@ -1351,7 +1351,7 @@
 		(at 141.01 53.34)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH vertical")
-		(property "Reference" "J3"
+		(property "Reference" "J23"
 			(at 1.25 -3.55 0)
 			(layer "F.SilkS")
 			(uuid "f154cd9b-4f94-467d-b083-83d4fe6127d4")
